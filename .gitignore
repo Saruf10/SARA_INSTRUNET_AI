@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual env
+.venv/
+venv/
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large datasets and generated outputs
+data/
+irmas_train/
+outputs/plots/
+outputs/confusion_matrices/
+outputs/*.png
+outputs/*.pkl
+
+# Runtime temp files
+scripts/temp_audio*.wav
+scripts/waveform*.png
+
+# Keep required inference artifacts
+!outputs/models/
+!outputs/models/instrunet_multilabel_audio_cnn_model.h5
+!outputs/label_mapping.pkl
